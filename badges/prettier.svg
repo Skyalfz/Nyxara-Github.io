@@ -1,0 +1,11 @@
+<svg xmlns="http:&#47;&#47;www.w3.org&#47;2000&#47;svg" width="118" height="20" role="img" aria-label="code style: prettier">
+  <title>code style: prettier</title>
+  <g shape-rendering="crispEdges">
+    <rect width="67" height="20" fill="#555"/>
+    <rect x="67" width="51" height="20" fill="#ff69b4"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+    <text x="345" y="140" transform="scale(.1)" fill="#fff" textLength="570">code style</text>
+    <text x="915" y="140" transform="scale(.1)" fill="#fff" textLength="410">prettier</text>
+  </g>
+</svg>

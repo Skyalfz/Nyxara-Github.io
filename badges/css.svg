@@ -1,0 +1,15 @@
+<svg xmlns="http:&#47;&#47;www.w3.org&#47;2000&#47;svg" width="96" height="20" role="img" aria-label="Language: CSS">
+  <title>Language: CSS</title>
+  <rect width="63" height="20" fill="#555"/>
+  <rect x="63" width="33" height="20" fill="#663399"/>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+    <g transform="scale(.1)">
+      <text x="325" y="150" fill="#010101" fill-opacity=".3" textLength="530">Language</text>
+      <text x="325" y="140" textLength="530">Language</text>
+    </g>
+    <g transform="scale(.1)">
+      <text x="785" y="150" fill="#010101" fill-opacity=".3" textLength="230">CSS</text>
+      <text x="785" y="140" textLength="230">CSS</text>
+    </g>
+  </g>
+</svg>
